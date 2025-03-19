@@ -24,4 +24,7 @@ Kubernetes Architecture
 
 ![image](https://github.com/user-attachments/assets/aff2c9d2-8cd1-43f0-bb0e-198625f7fd3d)
 
+![image](https://github.com/user-attachments/assets/37ef7676-b20f-4582-8a28-b1a37541a7f5)
+
+
 
