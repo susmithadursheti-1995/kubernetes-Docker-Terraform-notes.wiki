@@ -21,3 +21,7 @@ Each microservice is designed to perform a specific function or business capabil
 Kubernetes Architecture
 
 ![image](https://github.com/user-attachments/assets/cee80e14-ddb3-4e3b-959d-999afc229cd8)
+
+![image](https://github.com/user-attachments/assets/aff2c9d2-8cd1-43f0-bb0e-198625f7fd3d)
+
+
