@@ -28,5 +28,18 @@ Kubernetes Architecture
 
 ![image](https://github.com/user-attachments/assets/37ef7676-b20f-4582-8a28-b1a37541a7f5)
 
+Controller Manager
+
+The Kubernetes Controller Manager (often referred to as kube-controller-manager) is a core component in Kubernetes. It acts as a daemon that runs control loops, which are responsible for managing the state of the cluster. These control loops continuously monitor the cluster's current state via the API Server and work to align it with the desired state defined in the cluster's configuration2.
+
+Some examples of controllers managed by this component include:
+
+Replication Controller: Ensures the specified number of pod replicas are running.
+
+Namespace Controller: Handles the lifecycle of namespaces.
+
+Service Accounts Controller: Manages service accounts for pods.
+
+In essence, the Controller Manager is like the "brain" behind the scenes, ensuring everything in the cluster operates as intended. If you'd like, I can dive deeper into any specific controller!
 
 
