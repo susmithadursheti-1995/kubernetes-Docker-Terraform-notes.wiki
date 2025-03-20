@@ -42,4 +42,7 @@ Service Accounts Controller: Manages service accounts for pods.
 
 In essence, the Controller Manager is like the "brain" behind the scenes, ensuring everything in the cluster operates as intended. If you'd like, I can dive deeper into any specific controller!
 
+![image](https://github.com/user-attachments/assets/b1e25329-d8a1-40b8-a218-37c874a21eb2)
+
+
 
