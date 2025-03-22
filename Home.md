@@ -109,3 +109,6 @@ memory: "130Mi": Limits the container to use 130 MiB of memory.
 This configuration defines a Pod named nginx-pod that runs an nginx container, exposes port 80, and sets resource requests and limits to ensure optimal resource allocation. Let me know if you have further questions or need help tweaking this!
 
 ![image](https://github.com/user-attachments/assets/468e3c73-6f45-4ce0-a82f-effe25c5e349)
+
+![image](https://github.com/user-attachments/assets/02256c31-84e1-4452-8c9a-f101f1a6b732)
+
