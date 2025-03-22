@@ -61,6 +61,7 @@ To maintain replicas we use Replicasets
 ![image](https://github.com/user-attachments/assets/7b883692-0162-405a-816d-0e7afd2bb94c)
 
 https://github.com/nextopsvideos/kubernetesyt/blob/main/04_namespaces/ResourceControl/pod.yaml
+
 Pod:
 
 1. apiVersion: v1
@@ -106,3 +107,5 @@ cpu: "120m": Limits the container to use 120 millicores (0.12 cores) of CPU.
 memory: "130Mi": Limits the container to use 130 MiB of memory.
 
 This configuration defines a Pod named nginx-pod that runs an nginx container, exposes port 80, and sets resource requests and limits to ensure optimal resource allocation. Let me know if you have further questions or need help tweaking this!
+
+![image](https://github.com/user-attachments/assets/468e3c73-6f45-4ce0-a82f-effe25c5e349)
