@@ -113,3 +113,12 @@ This configuration defines a Pod named nginx-pod that runs an nginx container, e
 ![image](https://github.com/user-attachments/assets/02256c31-84e1-4452-8c9a-f101f1a6b732)
 
 Replicaset maintain the desired state even we delete one pod it will again create the pod according to the configuration. 
+
+![image](https://github.com/user-attachments/assets/f38093c6-964a-425f-866b-7ad0ebe17807)
+
+![image](https://github.com/user-attachments/assets/9c8e8569-bb80-42b0-9186-cfdba26da7a4)
+
+![image](https://github.com/user-attachments/assets/e7723c90-0998-42d6-a1b8-0f4963f53847)
+
+![image](https://github.com/user-attachments/assets/5a52e3a1-edf8-4628-9ab9-20c81a58798d)
+
