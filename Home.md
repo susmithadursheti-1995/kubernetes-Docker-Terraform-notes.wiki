@@ -59,3 +59,50 @@ We create or use Deployment when we want to replicate the similar pod.For high a
 To maintain replicas we use Replicasets
 
 ![image](https://github.com/user-attachments/assets/7b883692-0162-405a-816d-0e7afd2bb94c)
+
+apiVersion: v1 kind: Pod metadata: name: nginx-pod labels: name: nginx-pod spec: containers: - name: nginx image: nginx ports: - containerPort: 80 resources: requests: cpu: "60m" memory: "68Mi" limits: cpu: "120m" memory: "130Mi"
+Pod:
+
+1. apiVersion: v1
+Specifies the version of the Kubernetes API you are using. In this case, v1 indicates the stable version of the API.
+
+2. kind: Pod
+Defines the type of Kubernetes resource. Here, Pod represents the smallest deployable unit in Kubernetes, consisting of one or more containers.
+
+3. metadata
+Contains metadata about the Pod.
+
+name: nginx-pod: The unique name of your Pod within the namespace. It identifies the Pod.
+
+labels: Labels are key-value pairs used to categorize and organize resources.
+
+name: nginx-pod: A label that assigns the key name with the value nginx-pod. Labels are useful for selecting and filtering resources.
+
+4. spec
+Specifies the desired behavior and configuration of the Pod.
+
+containers: Defines the container(s) within the Pod.
+
+- name: nginx: The name of the container. This helps identify the container inside the Pod.
+
+image: nginx: Specifies the Docker image to use for the container. In this case, it's the nginx image from the default Docker registry.
+
+ports: Specifies the port(s) exposed by the container.
+
+containerPort: 80: Indicates that the container listens on port 80 for incoming traffic.
+
+resources: Defines resource requests and limits for the container.
+
+requests: Represents the minimum resources required for the container.
+
+cpu: "60m": Requests 60 millicores (0.06 cores) of CPU.
+
+memory: "68Mi": Requests 68 MiB (Mebibytes) of memory.
+
+limits: Specifies the maximum resources that the container can use.
+
+cpu: "120m": Limits the container to use 120 millicores (0.12 cores) of CPU.
+
+memory: "130Mi": Limits the container to use 130 MiB of memory.
+
+This configuration defines a Pod named nginx-pod that runs an nginx container, exposes port 80, and sets resource requests and limits to ensure optimal resource allocation. Let me know if you have further questions or need help tweaking this!
