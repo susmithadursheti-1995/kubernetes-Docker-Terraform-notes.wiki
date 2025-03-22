@@ -47,3 +47,6 @@ In essence, the Controller Manager is like the "brain" behind the scenes, ensuri
 ![image](https://github.com/user-attachments/assets/5819bee3-e306-4a10-abf4-457527c83539)
 
 ![image](https://github.com/user-attachments/assets/2daa1994-2c9f-4f65-b396-e7ba1346b67c)
+
+![image](https://github.com/user-attachments/assets/2b795539-1e15-43a2-8a4f-ed2629e096ca)
+
