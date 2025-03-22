@@ -52,6 +52,10 @@ In essence, the Controller Manager is like the "brain" behind the scenes, ensuri
 
 ![image](https://github.com/user-attachments/assets/ed268390-9a53-4e0d-b10a-1ff6cb5a2520)
 
-We create or use Deployment when we want to replicate the similar pod.For high availabilty we create pod replicas.
+We create or use Deployment when we want to replicate the similar pod.For high availabilty and scalability we create pod replicas.
 
 ![image](https://github.com/user-attachments/assets/d2f7810a-6e0c-45e7-baf0-eb6f5962db84)
+
+To maintain replicas we use Replicasets
+
+![image](https://github.com/user-attachments/assets/7b883692-0162-405a-816d-0e7afd2bb94c)
