@@ -60,7 +60,7 @@ To maintain replicas we use Replicasets
 
 ![image](https://github.com/user-attachments/assets/7b883692-0162-405a-816d-0e7afd2bb94c)
 
-apiVersion: v1 kind: Pod metadata: name: nginx-pod labels: name: nginx-pod spec: containers: - name: nginx image: nginx ports: - containerPort: 80 resources: requests: cpu: "60m" memory: "68Mi" limits: cpu: "120m" memory: "130Mi"
+https://github.com/nextopsvideos/kubernetesyt/blob/main/04_namespaces/ResourceControl/pod.yaml
 Pod:
 
 1. apiVersion: v1
