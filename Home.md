@@ -166,3 +166,19 @@ Replicaset maintain the desired state even we delete one pod it will again creat
 
 ![image](https://github.com/user-attachments/assets/c91412fc-ef59-451f-aae6-17edea50ff7b)
 
+![image](https://github.com/user-attachments/assets/7acff5b0-0cc3-4b31-9f93-3b6086d3e064)
+
+![image](https://github.com/user-attachments/assets/ee3e6e8f-1506-4ac1-b040-056339cd1c56)
+
+![image](https://github.com/user-attachments/assets/65e5c780-e6ad-4b6b-ad52-0c957c79a666)
+
+![image](https://github.com/user-attachments/assets/30076b0b-47b0-4639-bc2a-fb549436e9c4)
+
+![image](https://github.com/user-attachments/assets/7f97baa4-63ca-4d8c-94d0-20a59f08ea6d)
+
+![image](https://github.com/user-attachments/assets/cf1ffd7a-9b02-4c72-acf8-13503d3c2590)
+
+![image](https://github.com/user-attachments/assets/b7259036-629c-4afa-a396-9226c2a4b9ce)
+
+![image](https://github.com/user-attachments/assets/ef3ba2be-6891-448c-a716-3e173d31e40e)
+
