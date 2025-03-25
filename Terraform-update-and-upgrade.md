@@ -44,11 +44,13 @@ Execute the command: Run the following command:
 This command will: 
 Download and install the specified provider version.
 Update the .terraform.lock.hcl file with the new provider versions.
+
 4. (Optional) Lock Provider Versions:
 Commit the .terraform.lock.hcl file:
 After running terraform init -upgrade, commit the updated .terraform.lock.hcl file to your version control system to ensure consistency across your team and CI/CD pipelines.
 Use terraform providers lock (if needed):
 If you have team members or CI/CD jobs that run Terraform on different OS/chipsets, you might need to run terraform providers lock to write the hashes for multiple systems. 
+
 5. Check for Breaking Changes:
 Review the provider's changelog:
 Before upgrading, carefully review the provider's changelog for any breaking changes or required code adjustments.
