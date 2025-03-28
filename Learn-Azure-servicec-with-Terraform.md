@@ -50,7 +50,11 @@ Create a directory in which to test and run the sample Terraform code and make i
 
 
 
+
      data "azurerm_client_config" "current" {}
+
+![image](https://github.com/user-attachments/assets/7a4b0f12-c966-472f-96bf-8b2b96495e7e)
+
 
 
      resource "azurerm_resource_group" "example" {
@@ -60,6 +64,8 @@ Create a directory in which to test and run the sample Terraform code and make i
         location = "West Europe"
 
      }
+
+![image](https://github.com/user-attachments/assets/2e0b2cca-0e45-432b-817c-b32db7defc02)
 
 
        resource "azurerm_key_vault" "example" {
@@ -80,6 +86,8 @@ Create a directory in which to test and run the sample Terraform code and make i
 
 
           sku_name = "standard"
+
+![image](https://github.com/user-attachments/assets/b0be1ffc-ac85-445a-b7bf-7c4fec52628f)
 
 
         access_policy {
@@ -112,5 +120,7 @@ Create a directory in which to test and run the sample Terraform code and make i
    }
 
  }
+![image](https://github.com/user-attachments/assets/0d1565bd-39bd-43d1-b051-b7f0989dbbb5)
+
 
 ***
