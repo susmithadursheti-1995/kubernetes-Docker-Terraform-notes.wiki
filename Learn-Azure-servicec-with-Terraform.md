@@ -45,6 +45,8 @@ Create a directory in which to test and run the sample Terraform code and make i
 
 
 ![image](https://github.com/user-attachments/assets/9b6e7264-a83e-4fed-b58b-14b975df75cb)
+![image](https://github.com/user-attachments/assets/0d16a41b-2329-4e95-8540-4beddef57278)
+
 
 
 
