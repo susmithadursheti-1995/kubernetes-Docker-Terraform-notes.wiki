@@ -22,21 +22,14 @@ Create an Azure key vault key using azurerm_key_vault_key
 Create a directory in which to test and run the sample Terraform code and make it the current directory.
 
 
-> > * 1. 1. * `## provider "azurerm" {`
-
-> > * 1. 1. * `##   features {`
-
-> > * 1. 1. * `##     key_vault {`
-
-> > * 1. 1. * `##       purge_soft_delete_on_destroy    = true`
-
-> > * 1. 1. * `##       recover_soft_deleted_key_vaults = true`
-
-> > * 1. 1. * `##     }`
-
-> > * 1. 1. * `##   }`
-
-> > * 1. 1. * `## }`
+`provider "azurerm" {`
+  `features {`
+    `key_vault {`
+      `purge_soft_delete_on_destroy    = true`
+      `recover_soft_deleted_key_vaults = true`
+    `}`
+  `}`
+`}`
 
 
 
