@@ -1,3 +1,5 @@
+
+***
 https://learn.microsoft.com/en-us/azure/key-vault/keys/quick-create-terraform?tabs=azure-cli
 
 Azure Key Vault is a cloud service that provides a secure store for secrets, such as keys, passwords, and certificate. 
@@ -22,21 +24,21 @@ Create an Azure key vault key using azurerm_key_vault_key
 Create a directory in which to test and run the sample Terraform code and make it the current directory.
 
 
- provider "azurerm" {
+     provider "azurerm" {
 
-   features {
+        features {
 
-     key_vault {
+          key_vault {
 
-       purge_soft_delete_on_destroy    = true
+            purge_soft_delete_on_destroy    = true
 
-       recover_soft_deleted_key_vaults = true
+            recover_soft_deleted_key_vaults = true
 
-     }
+           }
 
-   }
+        }
 
- }
+      }
 
 
 
@@ -108,3 +110,5 @@ resource "azurerm_key_vault" "example" {
   }
 
 }
+
+***
