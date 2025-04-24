@@ -22,3 +22,8 @@ minikube config set driver virtualbox
 minikube start
 
 ![image](https://github.com/user-attachments/assets/6924f10e-0d22-478f-83e6-bea199affa6a)
+
+minikube start --no-vtx-check
+
+![image](https://github.com/user-attachments/assets/f814fcef-cf9b-4c3f-86e6-a37096fbbe65)
+
