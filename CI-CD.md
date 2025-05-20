@@ -1,3 +1,4 @@
+```YAML
 trigger:
 - main  # This specifies the branch that triggers the pipeline
 
